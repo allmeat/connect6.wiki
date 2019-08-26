@@ -8,3 +8,5 @@ Welcome to the connect6 wiki!
 * 심판 (6개 되는지 매 턴마다 체크, 첫 턴은 1개 두도록 제한)
 
 ### Task2: Rule Bot 만들기
+* task1의 버그/개선사항 적용 후
+* 각자 rule-based bot를 하나씩 구현한다
