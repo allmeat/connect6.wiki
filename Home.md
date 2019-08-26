@@ -6,3 +6,5 @@ Welcome to the connect6 wiki!
 * 판의 상황을 시각화 해주는 부분 (후순위)
 * 랜덤으로 플레이하는 봇 (baseline이지만, 시간나면 개선하기)
 * 심판 (6개 되는지 매 턴마다 체크, 첫 턴은 1개 두도록 제한)
+
+### Task2: Rule Bot 만들기
