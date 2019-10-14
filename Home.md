@@ -12,3 +12,4 @@ Welcome to the connect6 wiki!
 * 각자 rule-based bot를 하나씩 구현한다: baseline 역할
 
 ### Task3: Data augmentation 모듈 만들기
+* simulator 만들기: bot vs bot 참여하는 상황에서 기보 적재
