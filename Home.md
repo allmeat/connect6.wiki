@@ -10,3 +10,5 @@ Welcome to the connect6 wiki!
 ### Task2: Rule Bot 만들기
 * task1의 버그/개선사항 적용 후
 * 각자 rule-based bot를 하나씩 구현한다: baseline 역할
+
+### Task3: Data augmentation 모듈 만들기
